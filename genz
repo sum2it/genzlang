@@ -1,0 +1,68 @@
+#!/usr/bin/env python3
+"""
+Gen Z Lang CLI
+Execute .genz files
+"""
+
+import sys
+import os
+
+# Add parent directory to path so we can import genzlang
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+from genzlang.lexer import Lexer
+from genzlang.parser import Parser
+from genzlang.interpreter import Interpreter
+from genzlang.errors import GenZError
+
+
+def main():
+    """Main entry point for Gen Z Lang"""
+    if len(sys.argv) < 2:
+        print("Usage: genz <file.genz>")
+        print("Example: genz hello.genz")
+        sys.exit(1)
+
+    filename = sys.argv[1]
+
+    # Check file extension
+    if not filename.endswith('.genz'):
+        print(f"Bruh, that file needs a .genz extension, not whatever '{filename}' is")
+        sys.exit(1)
+
+    try:
+        # Read source file
+        with open(filename, 'r', encoding='utf-8') as f:
+            source = f.read()
+
+        # Lex (tokenize)
+        lexer = Lexer(source)
+        tokens = lexer.tokenize()
+
+        # Parse (build AST)
+        parser = Parser(tokens)
+        ast = parser.parse()
+
+        # Interpret (execute)
+        interpreter = Interpreter()
+        interpreter.interpret(ast)
+
+    except FileNotFoundError:
+        print(f"Bruh, can't find '{filename}'")
+        print(f"Make sure the file exists and the path is correct, bestie")
+        sys.exit(1)
+    except GenZError as e:
+        print(f"Error: {e}")
+        sys.exit(1)
+    except KeyboardInterrupt:
+        print("\n\nYeet! Caught that keyboard interrupt. Peace out!")
+        sys.exit(0)
+    except Exception as e:
+        print(f"Oof, something went wrong fr fr: {e}")
+        import traceback
+        traceback.print_exc()
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

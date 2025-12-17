@@ -1,0 +1,13 @@
+ngl Variable declarations and basic math
+rizz age = 20
+rizz vibe_score = 100
+rizz total = age + vibe_score
+
+yeet "Total vibe: "
+yeet total
+
+ngl Using comparisons
+vibe? vibe_score highkey >= 80:
+  yeet "Your vibes are immaculate fr fr"
+dead:
+  yeet "Vibes are kinda mid ngl"

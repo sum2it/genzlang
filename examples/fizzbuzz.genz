@@ -1,0 +1,11 @@
+ngl FizzBuzz but make it Gen Z
+
+grind from i = 1 to 100:
+  vibe? i % 15 no cap 0:
+    yeet "FizzBuzz"
+  no vibe? i % 3 no cap 0:
+    yeet "Fizz"
+  no vibe? i % 5 no cap 0:
+    yeet "Buzz"
+  dead:
+    yeet i

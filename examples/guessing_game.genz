@@ -1,0 +1,25 @@
+ngl Number guessing game
+
+yeet "=== Guessing Game ==="
+yeet "I'm thinking of a number between 1 and 100"
+
+rizz secret = 42
+rizz guesses = 0
+rizz won = mid
+
+keep slaying while won no cap mid:
+  rizz guess_str = vibe check "Enter your guess: "
+  rizz guess = glow_up(guess_str)
+  guesses = guesses + 1
+  vibe? guess no cap secret:
+    yeet "No cap, you got it!"
+    yeet "Took you "
+    yeet guesses
+    yeet " tries"
+    won = bussin
+  no vibe? guess lowkey < secret:
+    yeet "Too low, try again bestie"
+  dead:
+    yeet "Too high, bring it down"
+
+yeet "Thanks for playing!"

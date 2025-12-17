@@ -1,0 +1,2 @@
+# Gen Z Lang has no external dependencies
+# All functionality is built with Python standard library

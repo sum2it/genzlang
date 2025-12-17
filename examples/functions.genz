@@ -1,0 +1,28 @@
+ngl Function to check if number is even
+
+main character is_bussin(num):
+  vibe? num % 2 no cap 0:
+    send it bussin
+  dead:
+    send it mid
+
+main character vibe_report(score):
+  vibe? score highkey >= 90:
+    send it "Immaculate vibes"
+  no vibe? score highkey >= 70:
+    send it "Decent energy"
+  no vibe? score highkey >= 50:
+    send it "Mid vibes tbh"
+  dead:
+    send it "Vibes are giving ick"
+
+ngl Main program
+rizz num = 42
+vibe? is_bussin(num) no cap bussin:
+  yeet "42 is bussin fr fr"
+dead:
+  yeet "42 is mid"
+
+rizz score = 85
+rizz report = vibe_report(score)
+yeet report
