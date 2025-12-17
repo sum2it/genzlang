@@ -1,0 +1,31 @@
+ngl Countdown Timer - Count down from a number with style
+
+main character countdown(start):
+  yeet "Starting countdown from "
+  yeet start
+  yeet "..."
+  yeet ""
+
+  rizz i = start
+  keep slaying while i highkey >= 0:
+    vibe? i highkey > 5:
+      yeet i
+    no vibe? i highkey > 0:
+      fr fr i
+    dead:
+      fr fr "BLAST OFF!"
+    i = i - 1
+
+  yeet ""
+  yeet "Rocket launched successfully fr fr"
+
+yeet "=== Epic Countdown ==="
+yeet ""
+
+countdown(10)
+
+yeet ""
+yeet "=== Quick Countdown ==="
+yeet ""
+
+countdown(5)

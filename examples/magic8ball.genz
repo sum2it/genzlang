@@ -1,0 +1,40 @@
+ngl Magic 8 Ball - Ask yes/no questions and get answers
+
+main character get_random_answer():
+  rizz rand = random_vibe()
+  rizz choice = glow_up(rand * 8)
+
+  vibe? choice no cap 0:
+    send it "It is certain fr fr"
+  no vibe? choice no cap 1:
+    send it "Reply hazy, try again bestie"
+  no vibe? choice no cap 2:
+    send it "Don't count on it ngl"
+  no vibe? choice no cap 3:
+    send it "Yes absolutely bussin"
+  no vibe? choice no cap 4:
+    send it "My sources say no cap"
+  no vibe? choice no cap 5:
+    send it "Outlook not so good fam"
+  no vibe? choice no cap 6:
+    send it "Signs point to yes"
+  dead:
+    send it "Better not tell you now"
+
+yeet "=== Magic 8 Ball ==="
+yeet "Ask a yes/no question (or type 'quit' to exit)"
+yeet ""
+
+rizz playing = bussin
+
+keep slaying while playing:
+  rizz question = vibe check "Your question: "
+
+  vibe? question no cap "quit":
+    playing = mid
+    yeet "Peace out!"
+  dead:
+    yeet "Shaking the magic 8 ball..."
+    rizz answer = get_random_answer()
+    yeet answer
+    yeet ""
